@@ -30,6 +30,7 @@ Personal site for Bryon Scharenberg. Static single page served by GitHub Pages f
   - Director of Growth & GTM Strategy, Kalles Group (May 2022 to present)
   - Head of Recruiting & Marketing, Kalles Group (Aug 2019 to May 2022)
   - Recruiting Manager, Kalles Group (Oct 2018 to Aug 2019): 5 direct reports, 400+ interviews, 30+ hires
+  - Project Manager, Kalles Group (Jun 2018 to Oct 2018): led a 3.5-month CRM migration to a cloud platform
   - Smart Cookies: helped launch it (2024); designs each program, preps panelists, moderates every panel
-  - $0 to $4M+ is cumulative revenue on one account over nearly four years, with nearly 3x growth in 2023. Use "$4M+", not "$5M", unless a higher total is confirmed. Do not claim 150% growth.
+  - The account claim is "seven figures": one client account, grown from a single developer role across 6+ buying centers. Do not use a dollar figure or growth rate for it ($4M+, $5M, 3x, 150%) unless Bryon confirms a new one.
 - If a new claim can't be traced to the CV or a public source, ask before adding it.
